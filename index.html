@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Selectors</title>
+    <!-- 2: Internal styling: define rules that apply to the entire page for tags. -->
+    <style>
+      /* 
+        Syntax: 
+        elements { property: value }
+        */
+
+      /* Element selector (tag name): select all h4 tags */
+      h4 {
+        color: greenyellow;
+      }
+
+      /* ID Selector(#): selecting a specific element by its ID */
+      #para1 {
+        color: blueviolet;
+      }
+
+      /* Class selector(.): selecting all elements which have the specified class name */
+      .sub-heading {
+        background-color: antiquewhite;
+      }
+
+      .sub-heading-font {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1: Inline styling: define styles within a tag with style attribute -->
+    <h1 style="color: blue">CSS Selectors</h1>
+    <h3 class="sub-heading sub-heading-font">What is CSS?</h3>
+    <p id="para1">
+      CSS stands for Cascading Style Sheets. CSS can be used to style webpages
+      with color, font, positioning, spacing, sizing, decoration, and
+      transitionts.
+    </p>
+    <h4>Lorem ipsum dolor sit.</h4>
+    <h4 class="sub-heading">Lorem ipsum dolor sit.</h4>
+    <h4>Lorem ipsum dolor sit.</h4>
+  </body>
+</html>
