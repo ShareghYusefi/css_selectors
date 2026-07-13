@@ -4,32 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CSS Selectors</title>
-    <!-- 2: Internal styling: define rules that apply to the entire page for tags. -->
-    <style>
-      /* 
-        Syntax: 
-        elements { property: value }
-        */
-
-      /* Element selector (tag name): select all h4 tags */
-      h4 {
-        color: greenyellow;
-      }
-
-      /* ID Selector(#): selecting a specific element by its ID */
-      #para1 {
-        color: blueviolet;
-      }
-
-      /* Class selector(.): selecting all elements which have the specified class name */
-      .sub-heading {
-        background-color: antiquewhite;
-      }
-
-      .sub-heading-font {
-        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      }
-    </style>
+    <!-- 3: External style sheet for shared use -->
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <!-- 1: Inline styling: define styles within a tag with style attribute -->
